@@ -15741,58 +15741,6 @@
       "denkmal_layergroup": {
         "name": "ST: Denkmalschutz (WMS)",
         "layers": {
-          "denkmal_1": {
-            "name": "ST: Baudenkmal",
-            "gbl-view": "true",
-            "type": "ogc_wms",
-            "valid_epsg": [
-              "OGC:CRS84",
-              "EPSG:4326",
-              "EPSG:4258",
-              "EPSG:4267",
-              "EPSG:4269",
-              "EPSG:102113",
-              "EPSG:3785",
-              "EPSG:25832",
-              "EPSG:25833"
-            ],
-            "komgis_layerid": "1f9a00be-d5fc-4be4-b7b7-a82168cd620a",
-            "komgis_node": [
-              "Externe Geodienste",
-              "Land Sachsen-Anhalt",
-              "Denkmalschutz",
-              "WMS: Baudenkmal"
-            ],
-            "komgis_priority": "84100",
-            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=PS.ProtectedSitesbaudenkmalST&styles&tilePixelRatio=0&url=https://www.geodatenportal.sachsen-anhalt.de/wss-org2/service/INSPIRE_PS_LDA_WMS/guest",
-            "opacity": 0.75
-          },
-          "denkmal_2": {
-            "name": "ST: Kleindenkmal",
-            "gbl-view": "true",
-            "type": "ogc_wms",
-            "valid_epsg": [
-              "OGC:CRS84",
-              "EPSG:4326",
-              "EPSG:4258",
-              "EPSG:4267",
-              "EPSG:4269",
-              "EPSG:102113",
-              "EPSG:3785",
-              "EPSG:25832",
-              "EPSG:25833"
-            ],
-            "komgis_layerid": "ce5d76f2-9316-4d44-839c-54c9085fdc0b",
-            "komgis_node": [
-              "Externe Geodienste",
-              "Land Sachsen-Anhalt",
-              "Denkmalschutz",
-              "WMS: Kleindenkmal"
-            ],
-            "komgis_priority": "84200",
-            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=PS.ProtectedSiteskleindenkmalST&styles&tilePixelRatio=0&url=https://www.geodatenportal.sachsen-anhalt.de/wss-org2/service/INSPIRE_PS_LDA_WMS/guest",
-            "opacity": 0.75
-          },
           "denkmal_3": {
             "name": "ST: Denkmalbereich",
             "gbl-view": "true",
@@ -15808,7 +15756,7 @@
               "EPSG:25832",
               "EPSG:25833"
             ],
-            "komgis_layerid": "eb0f8b09-cb25-4125-ae68-7e10126dbb8d",
+            "komgis_layerid": "0ee9aa0e-36f2-454a-8535-ada43e1641d0",
             "komgis_node": [
               "Externe Geodienste",
               "Land Sachsen-Anhalt",
@@ -15816,33 +15764,7 @@
               "WMS: Denkmalbereich"
             ],
             "komgis_priority": "84300",
-            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png8&layers=PS.ProtectedSitesdenkmalbereichST&styles&tilePixelRatio=0&url=https://www.geodatenportal.sachsen-anhalt.de/wss-org2/service/INSPIRE_PS_LDA_WMS/guest",
-            "opacity": 0.75
-          },
-          "denkmal_4": {
-            "name": "ST: Archaeologisches Kulturdenkmal",
-            "gbl-view": "true",
-            "type": "ogc_wms",
-            "valid_epsg": [
-              "OGC:CRS84",
-              "EPSG:4326",
-              "EPSG:4258",
-              "EPSG:4267",
-              "EPSG:4269",
-              "EPSG:102113",
-              "EPSG:3785",
-              "EPSG:25832",
-              "EPSG:25833"
-            ],
-            "komgis_layerid": "d1ec7c69-1640-498a-a5a7-ab8523ec897a",
-            "komgis_node": [
-              "Externe Geodienste",
-              "Land Sachsen-Anhalt",
-              "Denkmalschutz",
-              "WMS: Archaeologisches Kulturdenkmal"
-            ],
-            "komgis_priority": "84400",
-            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png8&layers=PS.ProtectedSitesarchaeologischesKulturdenkmalST&styles&tilePixelRatio=0&url=https://www.geodatenportal.sachsen-anhalt.de/wss-org2/service/INSPIRE_PS_LDA_WMS/guest",
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=9&styles&tilePixelRatio=0&url=https://www.geodatenportal.sachsen-anhalt.de/wss-org2/service/denkmale/guest",
             "opacity": 0.75
           },
           "denkmal_5": {
@@ -15860,7 +15782,7 @@
               "EPSG:25832",
               "EPSG:25833"
             ],
-            "komgis_layerid": "736e18e4-3c0d-4155-8adf-eaa6ebffa088",
+            "komgis_layerid": "6a33f830-5465-4823-a1a5-d74495364d4b",
             "komgis_node": [
               "Externe Geodienste",
               "Land Sachsen-Anhalt",
@@ -15868,7 +15790,85 @@
               "WMS: Archaeologisches Flaechendenkmal"
             ],
             "komgis_priority": "84500",
-            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png8&layers=PS.ProtectedSitesarchaeologischesFlaechendenkmalST&styles&tilePixelRatio=0&url=https://www.geodatenportal.sachsen-anhalt.de/wss-org2/service/INSPIRE_PS_LDA_WMS/guest",
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=8&styles&tilePixelRatio=0&url=https://www.geodatenportal.sachsen-anhalt.de/wss-org2/service/denkmale/guest",
+            "opacity": 0.75
+          },
+          "denkmal_7": {
+            "name": "ST: Baudenkmal",
+            "gbl-view": "true",
+            "type": "ogc_wms",
+            "valid_epsg": [
+              "OGC:CRS84",
+              "EPSG:4326",
+              "EPSG:4258",
+              "EPSG:4267",
+              "EPSG:4269",
+              "EPSG:102113",
+              "EPSG:3785",
+              "EPSG:25832",
+              "EPSG:25833"
+            ],
+            "komgis_layerid": "3a9b5ab3-219c-4236-b806-0c79ec183400",
+            "komgis_node": [
+              "Externe Geodienste",
+              "Land Sachsen-Anhalt",
+              "Denkmalschutz",
+              "WMS: Baudenkmal"
+            ],
+            "komgis_priority": "84200",
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=11&styles=default&tilePixelRatio=0&url=https://www.geodatenportal.sachsen-anhalt.de/wss-org2/service/denkmale/guest",
+            "opacity": 0.75
+          },
+          "denkmal_2b": {
+            "name": "ST: Kleindenkmal",
+            "gbl-view": "true",
+            "type": "ogc_wms",
+            "valid_epsg": [
+              "OGC:CRS84",
+              "EPSG:4326",
+              "EPSG:4258",
+              "EPSG:4267",
+              "EPSG:4269",
+              "EPSG:102113",
+              "EPSG:3785",
+              "EPSG:25832",
+              "EPSG:25833"
+            ],
+            "komgis_layerid": "33454660-0579-472b-a092-a061e6b944ee",
+            "komgis_node": [
+              "Externe Geodienste",
+              "Land Sachsen-Anhalt",
+              "Denkmalschutz",
+              "WMS: Kleindenkmal"
+            ],
+            "komgis_priority": "84200",
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=12&styles&tilePixelRatio=0&url=https://www.geodatenportal.sachsen-anhalt.de/wss-org2/service/denkmale/guest",
+            "opacity": 0.75
+          },
+          "denkmal_2a": {
+            "name": "ST: Kleindenkmal (Point)",
+            "gbl-view": "true",
+            "type": "ogc_wms",
+            "valid_epsg": [
+              "OGC:CRS84",
+              "EPSG:4326",
+              "EPSG:4258",
+              "EPSG:4267",
+              "EPSG:4269",
+              "EPSG:102113",
+              "EPSG:3785",
+              "EPSG:25832",
+              "EPSG:25833"
+            ],
+            "komgis_layerid": "8ee839a7-a543-4991-9197-3f6943da5c55",
+            "komgis_node": [
+              "Externe Geodienste",
+              "Land Sachsen-Anhalt",
+              "Denkmalschutz",
+              "WMS: Kleindenkmal (Point)"
+            ],
+            "komgis_priority": "84200",
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=13&styles&tilePixelRatio=0&url=https://www.geodatenportal.sachsen-anhalt.de/wss-org2/service/denkmale/guest",
             "opacity": 0.75
           }
         },
