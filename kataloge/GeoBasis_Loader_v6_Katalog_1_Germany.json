@@ -5787,7 +5787,7 @@
           "EPSG:4326",
           "EPSG:3857"
         ],
-        "uri": "ccontextualWMSLegend=1&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=by_alkis_gmkg_komplett&styles&tilePixelRatio=0&url=https://geoservices.bayern.de/od/wms/alkis/v1/verwaltungsgrenzen",
+        "uri": "contextualWMSLegend=1&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=by_alkis_gmkg_komplett&styles&tilePixelRatio=0&url=https://geoservices.bayern.de/od/wms/alkis/v1/verwaltungsgrenzen",
         "seperator": true
       },
       "webkarte_farbig": {
@@ -8351,7 +8351,7 @@
           "EPSG:3046",
           "EPSG:3047"
         ],
-        "uri": "ccontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=hboris_feature&styles&tilePixelRatio=0&url=https://www.gds-srv.hessen.de/cgi-bin/lika-services/ogc-free-maps.ows?language%3Dger%26VERSION%3D1.3.0",
+        "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=hboris_feature&styles&tilePixelRatio=0&url=https://www.gds-srv.hessen.de/cgi-bin/lika-services/ogc-free-maps.ows?language%3Dger%26VERSION%3D1.3.0",
         "seperator": true,
         "opacity": 0.75
       },
