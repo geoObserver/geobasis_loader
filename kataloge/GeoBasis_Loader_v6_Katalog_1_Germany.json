@@ -17708,6 +17708,126 @@
         ],
         "strokeWidth": 0.1
       },
+      "tk_p10_layergroup": {
+        "name": "TH: Präsentationsausgabe P10 (WMS)",
+        "layers": {
+          "tk_10_farbig": {
+            "name": "TH: P10 Farbe (WMS)",
+            "gbl-view": "true",
+            "type": "ogc_wms",
+            "komgis_layerid": "0c2fc01d-a355-46aa-a5ca-8b3010a53150",
+            "komgis_node": [
+              "Externe Geodienste",
+              "Land Thüringen",
+              "Digitale Topografische Karten Präsentationsausgabe P10",
+              "WMS: P10 farbig"
+            ],
+            "komgis_priority": "90500",
+            "valid_epsg": [
+              "EPSG:25832",
+              "EPSG:25833",
+              "EPSG:31467",
+              "EPSG:31468",
+              "EPSG:4326",
+              "EPSG:4258",
+              "EPSG:3034",
+              "EPSG:3035",
+              "EPSG:3038",
+              "EPSG:3039",
+              "EPSG:3040",
+              "EPSG:3041",
+              "EPSG:3042",
+              "EPSG:3043",
+              "EPSG:3044",
+              "EPSG:3045",
+              "EPSG:3046",
+              "EPSG:3047",
+              "EPSG:3857"
+            ],
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=th_p10_col&styles&tilePixelRatio=0&url=https://www.geoproxy.geoportal-th.de/geoproxy/services/ctr/p10?VERSION%3D1.3.0",
+            "opacity": 0.75,
+            "minScale": 25000,
+            "maxScale": 1
+          },
+          "tk_25_farbig": {
+            "name": "TH: P10 Relief/Farbe (WMS)",
+            "gbl-view": "true",
+            "type": "ogc_wms",
+            "komgis_layerid": "7f4b17cb-fce0-49a9-9288-e9ff3d06569f",
+            "komgis_node": [
+              "Externe Geodienste",
+              "Land Thüringen",
+              "Digitale Topografische Karten Präsentationsausgabe P10",
+              "WMS: P10 Farbe/Relief"
+            ],
+            "komgis_priority": "90600",
+            "valid_epsg": [
+              "EPSG:25832",
+              "EPSG:25833",
+              "EPSG:31467",
+              "EPSG:31468",
+              "EPSG:4326",
+              "EPSG:4258",
+              "EPSG:3034",
+              "EPSG:3035",
+              "EPSG:3038",
+              "EPSG:3039",
+              "EPSG:3040",
+              "EPSG:3041",
+              "EPSG:3042",
+              "EPSG:3043",
+              "EPSG:3044",
+              "EPSG:3045",
+              "EPSG:3046",
+              "EPSG:3047",
+              "EPSG:3857"
+            ],
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=th_p10_top&styles&tilePixelRatio=0&url=https://www.geoproxy.geoportal-th.de/geoproxy/services/ctr/p10?VERSION%3D1.3.0",
+            "opacity": 0.75,
+            "minScale": 25000,
+            "maxScale": 1
+          },
+          "tk_50_farbig": {
+            "name": "TH: P10 Grau (WMS)",
+            "gbl-view": "true",
+            "type": "ogc_wms",
+            "komgis_layerid": "6fd3edd8-6e60-4abb-b4f9-50dd9c13d44",
+            "komgis_node": [
+              "Externe Geodienste",
+              "Land Thüringen",
+              "Digitale Topografische Karten Präsentationsausgabe P10",
+              "WMS: P10 grau"
+            ],
+            "komgis_priority": "90700",
+            "valid_epsg": [
+              "EPSG:25832",
+              "EPSG:25833",
+              "EPSG:31467",
+              "EPSG:31468",
+              "EPSG:4326",
+              "EPSG:4258",
+              "EPSG:3034",
+              "EPSG:3035",
+              "EPSG:3038",
+              "EPSG:3039",
+              "EPSG:3040",
+              "EPSG:3041",
+              "EPSG:3042",
+              "EPSG:3043",
+              "EPSG:3044",
+              "EPSG:3045",
+              "EPSG:3046",
+              "EPSG:3047",
+              "EPSG:3857"
+            ],
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=th_p10_gry&styles&tilePixelRatio=0&url=https://www.geoproxy.geoportal-th.de/geoproxy/services/ctr/p10?VERSION%3D1.3.0",
+            "opacity": 0.75,
+            "minScale": 25000,
+            "maxScale": 1
+          }
+        },
+        "seperator": true
+      },
       "tk_farbig_layergroup": {
         "name": "TH: Topograf. Karten farbig (WMS)",
         "layers": {
