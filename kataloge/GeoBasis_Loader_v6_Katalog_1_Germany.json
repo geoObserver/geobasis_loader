@@ -1039,7 +1039,7 @@
         "valid_epsg": [
           "EPSG:25832"
         ],
-        "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=web_light&styles=default&tileMatrixSet=EU_EPSG_25832_TOPPLUS&tilePixelRatio=0&url=https://sgx.geodatenzentrum.de/wmts_topplus_open/1.0.0/WMTSCapabilities.xml"
+        "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=web_light&styles=default&tileMatrixSet=EU_EPSG_25832_TOPPLUS&tilePixelRatio=0&url=https://sgx.geodatenzentrum.de/wmts_topplus_open/1.0.0/WMTSCapabilities.xml"
       },
       "TopPlusOpen_light_grau_wmts": {
         "name": "DE: TopPlusOpen light grau (WMST)",
@@ -1918,7 +1918,7 @@
               "EPSG:4647",
               "EPSG:5650"
             ],
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=100&styles&tilePixelRatio=0&url=https://via.bund.de/wsv/wind/www/wms/capabilities/"
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=100&styles&tilePixelRatio=0&url=https://via.bund.de/wsv/wind/www/wms/capabilities/"
           },
           "wind200": {
             "name": "DE: WInD-200 Objekte f. Regeln/Sichern des Wasserspiegels/hydrol. Messwesen (WMS)",
@@ -1953,7 +1953,7 @@
               "EPSG:4647",
               "EPSG:5650"
             ],
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=200&styles&tilePixelRatio=0&url=https://via.bund.de/wsv/wind/www/wms/capabilities/"
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=200&styles&tilePixelRatio=0&url=https://via.bund.de/wsv/wind/www/wms/capabilities/"
           },
           "wind300": {
             "name": "DE: WInD-300 Objekte f. Schiffsverkehr (WMS)",
@@ -1988,7 +1988,7 @@
               "EPSG:4647",
               "EPSG:5650"
             ],
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=300&styles&tilePixelRatio=0&url=https://via.bund.de/wsv/wind/www/wms/capabilities/"
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=300&styles&tilePixelRatio=0&url=https://via.bund.de/wsv/wind/www/wms/capabilities/"
           },
           "wind400": {
             "name": "DE: WInD-400 Objekte f. Sicherung/Erleichterung Schiffsverkehr (WMS)",
@@ -2023,7 +2023,7 @@
               "EPSG:4647",
               "EPSG:5650"
             ],
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=400&styles&tilePixelRatio=0&url=https://via.bund.de/wsv/wind/www/wms/capabilities/"
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=400&styles&tilePixelRatio=0&url=https://via.bund.de/wsv/wind/www/wms/capabilities/"
           },
           "wind500": {
             "name": "DE: WInD-500 Objekte f. Aufrechterhalten Kreuzungsverkehr (WMS)",
@@ -2058,7 +2058,7 @@
               "EPSG:4647",
               "EPSG:5650"
             ],
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=500&styles&tilePixelRatio=0&url=https://via.bund.de/wsv/wind/www/wms/capabilities/"
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=500&styles&tilePixelRatio=0&url=https://via.bund.de/wsv/wind/www/wms/capabilities/"
           },
           "wind600": {
             "name": "DE: WInD-600 Objekte f. sonstige unmittelbare Aufgaben (WMS)",
@@ -2093,7 +2093,7 @@
               "EPSG:4647",
               "EPSG:5650"
             ],
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=600&styles&tilePixelRatio=0&url=https://via.bund.de/wsv/wind/www/wms/capabilities/"
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=600&styles&tilePixelRatio=0&url=https://via.bund.de/wsv/wind/www/wms/capabilities/"
           },
           "wind700": {
             "name": "DE: WInD-700 Anlagen f. mittelbare Aufgaben (WMS)",
@@ -2128,7 +2128,7 @@
               "EPSG:4647",
               "EPSG:5650"
             ],
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=700&styles&tilePixelRatio=0&url=https://via.bund.de/wsv/wind/www/wms/capabilities/"
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=700&styles&tilePixelRatio=0&url=https://via.bund.de/wsv/wind/www/wms/capabilities/"
           }
         }
       },
@@ -2209,7 +2209,7 @@
               "EPSG:31469",
               "EPSG:104258"
             ],
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=DBWK1000GliederungWSV&styles&tilePixelRatio=0&url=https://via.bund.de/wsv/dbwk1000/wms?VERSION%3D1.3.0"
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=DBWK1000GliederungWSV&styles&tilePixelRatio=0&url=https://via.bund.de/wsv/dbwk1000/wms?VERSION%3D1.3.0"
           }
         }
       },
@@ -5435,7 +5435,7 @@
               "EPSG:25832",
               "EPSG:25833"
             ],
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&tilePixelRatio=0&url=https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_ALKIS_VGr_KatGr_E&layers=nora:v_al_gemarkung_label&layers=nora:v_al_gemarkung_vertrieb&styles=&styles=",
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&tilePixelRatio=0&url=https://owsproxy.lgl-bw.de/owsproxy/ows/WMS_LGL-BW_ALKIS_VGr_KatGr_E&layers=nora:v_al_gemarkung_label&layers=nora:v_al_gemarkung_vertrieb&styles=&styles=",
             "opacity": 0.75
           },
           "BW_Flurgrenzen": {
@@ -6635,7 +6635,7 @@
               "EPSG:4258",
               "EPSG:3857"
             ],
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=nge&styles&tilePixelRatio=0&url=https://isk.geobasis-bb.de/ows/vg_wms"
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=nge&styles&tilePixelRatio=0&url=https://isk.geobasis-bb.de/ows/vg_wms"
           },
           "gemvn": {
             "name": "BB: Namen Gemeindeverbände (WMS)",
@@ -9427,7 +9427,7 @@
               "WMS: DVG Ämter"
             ],
             "komgis_priority": "79900",
-            "uri": "ontextualWMSLegend=1&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=aemter&styles&tilePixelRatio=0&url=https://www.geodaten-mv.de/dienste/dvg_laiv_wms?VERSION%3D1.3.0",
+            "uri": "contextualWMSLegend=1&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=aemter&styles&tilePixelRatio=0&url=https://www.geodaten-mv.de/dienste/dvg_laiv_wms?VERSION%3D1.3.0",
             "opacity": 0.75
           },
           "kreise": {
@@ -10093,7 +10093,7 @@
               "EPSG:32633",
               "EPSG:4647"
             ],
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&tilePixelRatio=0&url=https://opendata.lgln.niedersachsen.de/doorman/noauth/verwaltungsgrenzen_wms&layers=ni_landkreise_umringe&layers=ni_landkreise_bezeichnungen&styles=&styles=",
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&tilePixelRatio=0&url=https://opendata.lgln.niedersachsen.de/doorman/noauth/verwaltungsgrenzen_wms&layers=ni_landkreise_umringe&layers=ni_landkreise_bezeichnungen&styles=&styles=",
             "opacity": 0.75
           },
           "NI_Samtgemeinden": {
@@ -10241,7 +10241,7 @@
               "EPSG:32633",
               "EPSG:4647"
             ],
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&tilePixelRatio=0&url=https://opendata.lgln.niedersachsen.de/doorman/noauth/verwaltungsgrenzen_wms&layers=ni_fluren_umringe&layers=ni_fluren_bezeichnung&styles=&styles=",
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&tilePixelRatio=0&url=https://opendata.lgln.niedersachsen.de/doorman/noauth/verwaltungsgrenzen_wms&layers=ni_fluren_umringe&layers=ni_fluren_bezeichnung&styles=&styles=",
             "opacity": 0.75
           }
         }
@@ -16216,7 +16216,7 @@
               "WMS: Deiche und Wände"
             ],
             "komgis_priority": "76000",
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=lhw_hwrmrl_deiche_waende&styles&tilePixelRatio=0&url=http://www.geofachdatenserver.de/ws/wms/3e63df0e-407f-e46a/LHW-LSA_HWRMRL/ows.wms"
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=lhw_hwrmrl_deiche_waende&styles&tilePixelRatio=0&url=http://www.geofachdatenserver.de/ws/wms/3e63df0e-407f-e46a/LHW-LSA_HWRMRL/ows.wms"
           },
           "howa_2": {
             "name": "ST: Polder und Rückhaltebecken (WMS)",
@@ -16249,7 +16249,7 @@
               "WMS: Polder und Rückhaltebecken"
             ],
             "komgis_priority": "85010",
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=lhw_hwrmrl_polder_rhb&styles&tilePixelRatio=0&url=http://www.geofachdatenserver.de/ws/wms/3e63df0e-407f-e46a/LHW-LSA_HWRMRL/ows.wms",
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=lhw_hwrmrl_polder_rhb&styles&tilePixelRatio=0&url=http://www.geofachdatenserver.de/ws/wms/3e63df0e-407f-e46a/LHW-LSA_HWRMRL/ows.wms",
             "opacity": 0.75
           }
         }
@@ -16288,7 +16288,7 @@
               "WMS: Anschlaglinie"
             ],
             "komgis_priority": "76010",
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=lhw_hwrmrl_anschlagliniene_hqextrem&styles&tilePixelRatio=0&url=http://www.geofachdatenserver.de/ws/wms/3e63df0e-407f-e46a/LHW-LSA_HWRMRL/ows.wms"
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=lhw_hwrmrl_anschlagliniene_hqextrem&styles&tilePixelRatio=0&url=http://www.geofachdatenserver.de/ws/wms/3e63df0e-407f-e46a/LHW-LSA_HWRMRL/ows.wms"
           },
           "hq200_2": {
             "name": "ST: Wassertiefen (WMS)",
@@ -16321,7 +16321,7 @@
               "WMS: Wassertiefen"
             ],
             "komgis_priority": "86490",
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=lhw_hwrmrl_wt_hq200&styles&tilePixelRatio=0&url=http://www.geofachdatenserver.de/ws/wms/3e63df0e-407f-e46a/LHW-LSA_HWRMRL/ows.wms",
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=lhw_hwrmrl_wt_hq200&styles&tilePixelRatio=0&url=http://www.geofachdatenserver.de/ws/wms/3e63df0e-407f-e46a/LHW-LSA_HWRMRL/ows.wms",
             "opacity": 0.75
           },
           "hq200_3": {
@@ -16355,7 +16355,7 @@
               "WMS: Flächennutzung im Überflutungsgebiet"
             ],
             "komgis_priority": "86500",
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=lhw_hwrmrl_btnt_hq200&styles&tilePixelRatio=0&url=http://www.geofachdatenserver.de/ws/wms/3e63df0e-407f-e46a/LHW-LSA_HWRMRL/ows.wms",
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=lhw_hwrmrl_btnt_hq200&styles&tilePixelRatio=0&url=http://www.geofachdatenserver.de/ws/wms/3e63df0e-407f-e46a/LHW-LSA_HWRMRL/ows.wms",
             "opacity": 0.75
           }
         }
@@ -16394,7 +16394,7 @@
               "WMS: Wassertiefen"
             ],
             "komgis_priority": "86470",
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=lhw_hwrmrl_wt_hq100&styles&tilePixelRatio=0&url=http://www.geofachdatenserver.de/ws/wms/3e63df0e-407f-e46a/LHW-LSA_HWRMRL/ows.wms",
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=lhw_hwrmrl_wt_hq100&styles&tilePixelRatio=0&url=http://www.geofachdatenserver.de/ws/wms/3e63df0e-407f-e46a/LHW-LSA_HWRMRL/ows.wms",
             "opacity": 0.75
           },
           "hq100_3": {
@@ -16428,7 +16428,7 @@
               "WMS: Flächennutzung im Überflutungsgebiet"
             ],
             "komgis_priority": "86480",
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=lhw_hwrmrl_btnt_hq100&styles&tilePixelRatio=0&url=http://www.geofachdatenserver.de/ws/wms/3e63df0e-407f-e46a/LHW-LSA_HWRMRL/ows.wms",
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=lhw_hwrmrl_btnt_hq100&styles&tilePixelRatio=0&url=http://www.geofachdatenserver.de/ws/wms/3e63df0e-407f-e46a/LHW-LSA_HWRMRL/ows.wms",
             "opacity": 0.75
           }
         }
@@ -16467,7 +16467,7 @@
               "WMS: Wassertiefen"
             ],
             "komgis_priority": "86450",
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=lhw_hwrmrl_wt_hq10_20&styles&tilePixelRatio=0&url=http://www.geofachdatenserver.de/ws/wms/3e63df0e-407f-e46a/LHW-LSA_HWRMRL/ows.wms",
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=lhw_hwrmrl_wt_hq10_20&styles&tilePixelRatio=0&url=http://www.geofachdatenserver.de/ws/wms/3e63df0e-407f-e46a/LHW-LSA_HWRMRL/ows.wms",
             "opacity": 0.75
           },
           "hq10_3": {
@@ -16501,7 +16501,7 @@
               "WMS: Flächennutzung im Überflutungsgebiet"
             ],
             "komgis_priority": "86460",
-            "uri": "ontextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=lhw_hwrmrl_btnt_hq10_20&styles&tilePixelRatio=0&url=http://www.geofachdatenserver.de/ws/wms/3e63df0e-407f-e46a/LHW-LSA_HWRMRL/ows.wms",
+            "uri": "contextualWMSLegend=0&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=lhw_hwrmrl_btnt_hq10_20&styles&tilePixelRatio=0&url=http://www.geofachdatenserver.de/ws/wms/3e63df0e-407f-e46a/LHW-LSA_HWRMRL/ows.wms",
             "opacity": 0.75
           }
         }
@@ -17592,7 +17592,7 @@
               "WMS: DVG Fluren Beschriftung"
             ],
             "komgis_priority": "79900",
-            "uri": "ontextualWMSLegend=1&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=gmkueb_flur_name&styles&tilePixelRatio=0&url=https://www.geoproxy.geoportal-th.de/geoproxy/services/GRENZUEB?VERSION%3D1.3.0",
+            "uri": "contextualWMSLegend=1&crs=EPSG:placeholder&dpiMode=7&featureCount=10&format=image/png&layers=gmkueb_flur_name&styles&tilePixelRatio=0&url=https://www.geoproxy.geoportal-th.de/geoproxy/services/GRENZUEB?VERSION%3D1.3.0",
             "opacity": 0.75
           }
         }
@@ -17791,7 +17791,7 @@
             "name": "TH: P10 Grau (WMS)",
             "gbl-view": "true",
             "type": "ogc_wms",
-            "komgis_layerid": "6fd3edd8-6e60-4abb-b4f9-50dd9c13d44",
+            "komgis_layerid": "6ce0d447-0b4e-49f9-a82d-986ca4d29cee",
             "komgis_node": [
               "Externe Geodienste",
               "Land Thüringen",
